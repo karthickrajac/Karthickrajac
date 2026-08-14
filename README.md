@@ -42,7 +42,7 @@
 # 🚀 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,sql,html,css,bootstrap,js,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,mysql,html,css,bootstrap,js,github,vscode" />
 </p>
 
 ---
